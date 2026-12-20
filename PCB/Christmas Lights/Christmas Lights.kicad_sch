@@ -1473,6 +1473,105 @@
 			)
 			(embedded_fonts no)
 		)
+		(symbol "Mechanical:MountingHole"
+			(pin_names
+				(offset 1.016)
+			)
+			(exclude_from_sim no)
+			(in_bom no)
+			(on_board yes)
+			(in_pos_files yes)
+			(duplicate_pin_numbers_are_jumpers no)
+			(property "Reference" "H"
+				(at 0 5.08 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Value" "MountingHole"
+				(at 0 3.175 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Footprint" ""
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Datasheet" ""
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Description" "Mounting Hole without connection"
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "ki_keywords" "mounting hole"
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "ki_fp_filters" "MountingHole*"
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(symbol "MountingHole_0_1"
+				(circle
+					(center 0 0)
+					(radius 1.27)
+					(stroke
+						(width 1.27)
+						(type default)
+					)
+					(fill
+						(type none)
+					)
+				)
+			)
+			(embedded_fonts no)
+		)
 		(symbol "Timer:NE555P"
 			(exclude_from_sim no)
 			(in_bom yes)
@@ -2058,13 +2157,19 @@
 		(color 0 0 0 0)
 		(uuid "e3b03cfa-f338-471c-88d1-8879c544c9a8")
 	)
+	(junction
+		(at 53.34 22.86)
+		(diameter 0)
+		(color 0 0 0 0)
+		(uuid "e455578e-4bd7-4f6a-ae13-7dce4dc87666")
+	)
 	(no_connect
 		(at 146.05 113.03)
 		(uuid "4cc96032-5ef4-4ee2-a4e2-627386751cac")
 	)
 	(wire
 		(pts
-			(xy 38.1 22.86) (xy 62.23 22.86)
+			(xy 38.1 22.86) (xy 53.34 22.86)
 		)
 		(stroke
 			(width 0)
@@ -2254,6 +2359,16 @@
 	)
 	(wire
 		(pts
+			(xy 53.34 22.86) (xy 62.23 22.86)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "84214d99-0df7-4465-9603-478d39e9df91")
+	)
+	(wire
+		(pts
 			(xy 60.96 39.37) (xy 60.96 36.83)
 		)
 		(stroke
@@ -2321,6 +2436,16 @@
 			(type default)
 		)
 		(uuid "984b5ca7-41a7-4aee-9b85-cd2a87b56597")
+	)
+	(wire
+		(pts
+			(xy 53.34 22.86) (xy 53.34 24.13)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "997bcde8-43de-4762-b060-6800c0e1f262")
 	)
 	(wire
 		(pts
@@ -2514,7 +2639,7 @@
 	)
 	(wire
 		(pts
-			(xy 53.34 45.72) (xy 53.34 29.21)
+			(xy 53.34 45.72) (xy 53.34 31.75)
 		)
 		(stroke
 			(width 0)
@@ -3340,10 +3465,9 @@
 		(on_board yes)
 		(in_pos_files yes)
 		(dnp no)
-		(fields_autoplaced yes)
 		(uuid "0df14d26-b77e-41ce-be30-fba3ca3a9601")
 		(property "Reference" "D8"
-			(at 82.55 23.8125 0)
+			(at 84.328 24.638 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -3353,7 +3477,7 @@
 			)
 		)
 		(property "Value" "LED"
-			(at 85.09 23.8125 0)
+			(at 85.598 24.892 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -4090,6 +4214,82 @@
 			(project "Christmas Lights"
 				(path "/93fde599-3441-4f20-b1f0-240d0552cde1"
 					(reference "U1")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "Mechanical:MountingHole")
+		(at 95.25 132.08 0)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom no)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(fields_autoplaced yes)
+		(uuid "7ae6071a-2b01-4157-b36f-b1417b141cf6")
+		(property "Reference" "H1"
+			(at 97.79 130.8099 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(property "Value" "MountingHole"
+			(at 97.79 133.3499 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(property "Footprint" "MountingHole:MountingHole_4.3mm_M4_DIN965_Pad"
+			(at 95.25 132.08 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 95.25 132.08 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" "Mounting Hole without connection"
+			(at 95.25 132.08 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(instances
+			(project "Christmas Lights"
+				(path "/93fde599-3441-4f20-b1f0-240d0552cde1"
+					(reference "H1")
 					(unit 1)
 				)
 			)
@@ -5151,7 +5351,7 @@
 				(justify left)
 			)
 		)
-		(property "Footprint" "Package_DIP:DIP-8_W7.62mm"
+		(property "Footprint" "asdasd:N16"
 			(at 133.35 97.79 0)
 			(hide yes)
 			(show_name no)
@@ -5243,7 +5443,7 @@
 	)
 	(symbol
 		(lib_id "Device:LED")
-		(at 53.34 25.4 270)
+		(at 53.34 27.94 270)
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
@@ -5253,7 +5453,7 @@
 		(dnp no)
 		(uuid "cb94af42-9a9e-443a-93fe-47f10ad79e89")
 		(property "Reference" "D1"
-			(at 54.102 17.78 0)
+			(at 54.102 20.32 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -5263,7 +5463,7 @@
 			)
 		)
 		(property "Value" "LED"
-			(at 51.562 33.528 0)
+			(at 51.562 36.068 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -5273,7 +5473,7 @@
 			)
 		)
 		(property "Footprint" "LED_THT:LED_D3.0mm"
-			(at 53.34 25.4 0)
+			(at 53.34 27.94 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -5284,7 +5484,7 @@
 			)
 		)
 		(property "Datasheet" ""
-			(at 53.34 25.4 0)
+			(at 53.34 27.94 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -5295,7 +5495,7 @@
 			)
 		)
 		(property "Description" "Light emitting diode"
-			(at 53.34 25.4 0)
+			(at 53.34 27.94 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -5306,7 +5506,7 @@
 			)
 		)
 		(property "Sim.Pins" "1=K 2=A"
-			(at 53.34 25.4 0)
+			(at 53.34 27.94 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
